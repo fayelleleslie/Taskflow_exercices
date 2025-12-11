@@ -1,1 +1,5 @@
-const PORT = 8080;
+<<<<<<< HEAD
+const PORT = 5000;
+=======
+const PORT = 5000;
+>>>>>>> feature/new-port
